@@ -1,6 +1,6 @@
 # QR Dine — Customer Web App
 
-Bold food-pop customer QR menu, live in-app camera QR scanner, dish customization, cart checkout, loyalty rewards, and real-time order tracking.
+Bold food-pop customer QR menu with Supabase Auth (login, signup, magic link & callback), live in-app camera QR scanner, dish customization, cart checkout, loyalty rewards, and real-time order tracking.
 
 > Standalone build of `apps/customer` from the [qrdine_bd](https://github.com/MugdhoandMuntaha/qrdine_bd) monorepo. Includes bundled `@qrdine/ui` at `./packages/ui` so it installs and builds independently (e.g. on Vercel).
 
